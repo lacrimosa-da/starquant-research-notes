@@ -1,0 +1,21 @@
+# 星辰研究所 · StarQuant Research Notes v0.1.0
+
+五篇独立研究方法笔记（2026年12月24日、26日），署名：星辰研究所（Lacrimosa Jin，ORCID https://orcid.org/0009-0004-8247-1072）。
+
+这是一份公开研究笔记合集，不是同行评审论文，也不是完整的实验复现包。已公开的独立教学软件 [StarQuant Audit v0.1.0](https://github.com/lacrimosa-da/starquant-audit) 提供 Python 源码、虚构成交、单元测试与 Bootstrap 示例。研究笔记中的原始实验实现与历史输入不在本仓库中；仅公开方法、脱敏汇总、解释与局限。合成研究的比例不能解释为真实市场误报率。历史结果不能解释为样本外证据或交易建议。
+
+| 笔记 | 数据/证据类型 |
+| --- | --- |
+| [01 序贯证据、重叠窗口与错误率](01-sequential-evidence.md) | 合成模拟 |
+| [02 配对留一与公平基准](02-leave-one-out.md) | 脱敏历史汇总 |
+| [03 变异与反例测试](03-mutation-testing.md) | 内部审计程序测试的脱敏汇总 |
+| [04 稳定性认证与确认延迟](04-stability-certification.md) | 合成模拟 |
+| [05 交易链依赖、等效样本量及价值分解](05-dependence-and-effective-sample.md) | 脱敏历史汇总与数学示例 |
+
+不含具体证券代码、真实账户、私有交易规则、生产系统、用户凭据、第三方数据原表或论文全文。参考论文仅作为学术来源链接；这些实验属于独立探索，不宣称完整复现。
+
+引用时请注明作者、版本及各篇标题；DOI 将在正式存档完成后补充。本合集为公开研究笔记。
+
+## 许可
+
+文字笔记采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（须保留署名）。StarQuant Audit 软件仍依其自身 MIT 许可证授权。
