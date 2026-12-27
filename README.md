@@ -1,5 +1,7 @@
 # 星辰研究所 · StarQuant Research Notes v0.1.0
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25680196.svg)](https://doi.org/10.5281/zenodo.25680196)
+
 五篇独立研究方法笔记（2026年12月24日、26日），署名：星辰研究所（Lacrimosa Jin，ORCID https://orcid.org/0009-0004-8247-1072）。
 
 这是一份公开研究笔记合集，不是同行评审论文，也不是完整的实验复现包。已公开的独立教学软件 [StarQuant Audit v0.1.0](https://github.com/lacrimosa-da/starquant-audit) 提供 Python 源码、虚构成交、单元测试与 Bootstrap 示例。研究笔记中的原始实验实现与历史输入不在本仓库中；仅公开方法、脱敏汇总、解释与局限。合成研究的比例不能解释为真实市场误报率。历史结果不能解释为样本外证据或交易建议。
@@ -14,8 +16,18 @@
 
 不含具体证券代码、真实账户、私有交易规则、生产系统、用户凭据、第三方数据原表或论文全文。参考论文仅作为学术来源链接；这些实验属于独立探索，不宣称完整复现。
 
-引用时请注明作者、版本及各篇标题；DOI 将在正式存档完成后补充。本合集为公开研究笔记。
+引用时请注明作者、版本及各篇标题；DOI: https://doi.org/10.5281/zenodo.25680196。本合集为公开研究笔记。
 
 ## 许可
 
 文字笔记采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（须保留署名）。StarQuant Audit 软件仍依其自身 MIT 许可证授权。
+
+## Citation / 引用
+
+Jin, L. (2026, December 27). *StarQuant Research Notes v0.1.0: Evidence, Robustness, and Research Auditing* [Report]. Zenodo. https://doi.org/10.5281/zenodo.25680196
+
+- ORCID: https://orcid.org/0009-0004-8247-1072
+- [BibTeX](CITATION.bib)
+- [Immutable archived source commit](https://github.com/lacrimosa-da/starquant-research-notes/tree/e661d32e8d672bd4e10f5021dd61dd30b38e98d8) (version 0.1.0; CC BY 4.0).
+
+The DOI identifies the archived version, not the moving main branch. Citation metadata was added to main after archival; the archived files are unchanged.
