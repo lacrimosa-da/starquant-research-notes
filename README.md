@@ -31,3 +31,14 @@ Jin, L. (2026, December 27). *StarQuant Research Notes v0.1.0: Evidence, Robustn
 - [Immutable archived source commit](https://github.com/lacrimosa-da/starquant-research-notes/tree/e661d32e8d672bd4e10f5021dd61dd30b38e98d8) (version 0.1.0; CC BY 4.0).
 
 The DOI identifies the archived version, not the moving main branch. Citation metadata was added to main after archival; the archived files are unchanged.
+
+
+## 第二辑 / Volume 2
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25726902.svg)](https://doi.org/10.5281/zenodo.25726902)
+
+[研究笔记第二辑（2026-12-29）](volume-2/): mechanical overlap and pseudo-memory, point-in-time universes and MNAR, and source sensitivity. 包含三项离线合成脚本与一篇脱敏负结果研究；完整历史数据不公开。
+
+Jin, L. (2026, December 29). *StarQuant Research Notes — Volume 2: Mechanical Overlap, Missingness, and Source Sensitivity* (v0.1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25726902
+
+[归档源码快照](https://github.com/lacrimosa-da/starquant-research-notes/tree/810980d88145897e70f6c415aad4aa977eca0c74/volume-2)。第一辑 DOI 与归档文件不变；第二辑另有独立 DOI。
