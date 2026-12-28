@@ -1,0 +1,75 @@
+{
+  "ranking": {
+    "hindsight_survivors": {
+      "picks": [
+        "A",
+        "C"
+      ],
+      "cash_slots": 0,
+      "return_pp": "21/2"
+    },
+    "listed_asof": {
+      "picks": [
+        "A",
+        "B"
+      ],
+      "cash_slots": 0,
+      "return_pp": "5"
+    },
+    "screen_then_rank": {
+      "picks": [
+        "B",
+        "C"
+      ],
+      "cash_slots": 0,
+      "return_pp": "-9/2"
+    },
+    "rank_then_screen": {
+      "picks": [
+        "B"
+      ],
+      "cash_slots": 1,
+      "return_pp": "-5"
+    }
+  },
+  "negative_control": {
+    "hindsight_survivors": {
+      "picks": [
+        "A",
+        "B"
+      ],
+      "cash_slots": 0,
+      "return_pp": "5"
+    },
+    "listed_asof": {
+      "picks": [
+        "A",
+        "B"
+      ],
+      "cash_slots": 0,
+      "return_pp": "5"
+    },
+    "screen_then_rank": {
+      "picks": [
+        "A",
+        "B"
+      ],
+      "cash_slots": 0,
+      "return_pp": "5"
+    },
+    "rank_then_screen": {
+      "picks": [
+        "A",
+        "B"
+      ],
+      "cash_slots": 0,
+      "return_pp": "5"
+    }
+  },
+  "MNAR_exact": {
+    "observed_mean_pp": 1,
+    "lower_pp": "-6/5",
+    "upper_pp": "14/5",
+    "tipping_pp": "-4"
+  }
+}

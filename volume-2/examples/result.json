@@ -1,0 +1,258 @@
+{
+  "A": {
+    "all_pit": {
+      "mean": -0.148332,
+      "positive_rate": 0.002,
+      "q025": -0.245,
+      "q975": -0.055
+    },
+    "future_survivor": {
+      "mean": -0.044248,
+      "positive_rate": 0.2165,
+      "q025": -0.147135,
+      "q975": 0.059302
+    },
+    "random_minus_pit": {
+      "mean": -0.000146,
+      "positive_rate": 0.496,
+      "q025": -0.036224,
+      "q975": 0.035812
+    },
+    "random_survival_control": {
+      "mean": -0.148479,
+      "positive_rate": 0.002,
+      "q025": -0.251449,
+      "q975": -0.044587
+    },
+    "survivor_minus_pit": {
+      "mean": 0.104085,
+      "positive_rate": 1.0,
+      "q025": 0.068539,
+      "q975": 0.14456
+    },
+    "tradeable_future_survivor": {
+      "mean": -0.105979,
+      "positive_rate": 0.0485,
+      "q025": -0.231545,
+      "q975": 0.019355
+    },
+    "tradeable_pit": {
+      "mean": -0.148079,
+      "positive_rate": 0.008,
+      "q025": -0.267904,
+      "q975": -0.027323
+    }
+  },
+  "A_analytic": {
+    "all_pit": -0.15,
+    "future_survivor": -0.04547941261157501,
+    "random_survival_control": -0.15,
+    "tradeable_future_survivor": -0.10744680851063831,
+    "tradeable_pit": -0.15
+  },
+  "A_mean_counts": {
+    "all_pit": 400.0,
+    "future_survivor": 347.5335,
+    "random_survival_control": 347.4255,
+    "tradeable_future_survivor": 244.8755,
+    "tradeable_pit": 260.336
+  },
+  "B": {
+    "MCAR_bias": {
+      "mean": 0.000614,
+      "positive_rate": 0.499,
+      "q025": -0.065812,
+      "q975": 0.066888
+    },
+    "MCAR_lower": {
+      "mean": -0.455633,
+      "positive_rate": 0.0,
+      "q025": -0.545,
+      "q975": -0.36
+    },
+    "MCAR_missing_rate": {
+      "mean": 0.315086,
+      "positive_rate": 1.0,
+      "q025": 0.27,
+      "q975": 0.3625
+    },
+    "MCAR_observed": {
+      "mean": -0.159199,
+      "positive_rate": 0.004,
+      "q025": -0.275182,
+      "q975": -0.034783
+    },
+    "MCAR_tipping_missing_mean": {
+      "mean": 0.348986,
+      "positive_rate": 0.996,
+      "q025": 0.077419,
+      "q975": 0.62973
+    },
+    "MCAR_truth": {
+      "mean": -0.159813,
+      "positive_rate": 0.0005,
+      "q025": -0.26,
+      "q975": -0.06
+    },
+    "MCAR_upper": {
+      "mean": 0.17454,
+      "positive_rate": 1.0,
+      "q025": 0.08,
+      "q975": 0.27
+    },
+    "MNAR_moderate_bias": {
+      "mean": 0.363511,
+      "positive_rate": 1.0,
+      "q025": 0.296495,
+      "q975": 0.434313
+    },
+    "MNAR_moderate_lower": {
+      "mean": -0.206703,
+      "positive_rate": 0.0,
+      "q025": -0.305,
+      "q975": -0.11
+    },
+    "MNAR_moderate_missing_rate": {
+      "mean": 0.314796,
+      "positive_rate": 1.0,
+      "q025": 0.27,
+      "q975": 0.36
+    },
+    "MNAR_moderate_observed": {
+      "mean": 0.203698,
+      "positive_rate": 1.0,
+      "q025": 0.09403,
+      "q975": 0.317266
+    },
+    "MNAR_moderate_tipping_missing_mean": {
+      "mean": -0.446917,
+      "positive_rate": 0.0,
+      "q025": -0.722951,
+      "q975": -0.196774
+    },
+    "MNAR_moderate_truth": {
+      "mean": -0.159813,
+      "positive_rate": 0.0005,
+      "q025": -0.26,
+      "q975": -0.06
+    },
+    "MNAR_moderate_upper": {
+      "mean": 0.42289,
+      "positive_rate": 1.0,
+      "q025": 0.34,
+      "q975": 0.505
+    },
+    "MNAR_reverse_bias": {
+      "mean": -0.348217,
+      "positive_rate": 0.0,
+      "q025": -0.417727,
+      "q975": -0.276944
+    },
+    "MNAR_reverse_lower": {
+      "mean": -0.676785,
+      "positive_rate": 0.0,
+      "q025": -0.755,
+      "q975": -0.59
+    },
+    "MNAR_reverse_missing_rate": {
+      "mean": 0.285121,
+      "positive_rate": 1.0,
+      "q025": 0.24,
+      "q975": 0.33
+    },
+    "MNAR_reverse_observed": {
+      "mean": -0.508029,
+      "positive_rate": 0.0,
+      "q025": -0.612195,
+      "q975": -0.395775
+    },
+    "MNAR_reverse_tipping_missing_mean": {
+      "mean": 1.285332,
+      "positive_rate": 1.0,
+      "q025": 0.93125,
+      "q975": 1.728283
+    },
+    "MNAR_reverse_truth": {
+      "mean": -0.159813,
+      "positive_rate": 0.0005,
+      "q025": -0.26,
+      "q975": -0.06
+    },
+    "MNAR_reverse_upper": {
+      "mean": -0.106543,
+      "positive_rate": 0.015,
+      "q025": -0.205,
+      "q975": -0.01
+    },
+    "MNAR_severe_bias": {
+      "mean": 0.757945,
+      "positive_rate": 1.0,
+      "q025": 0.664661,
+      "q975": 0.851244
+    },
+    "MNAR_severe_lower": {
+      "mean": -0.206703,
+      "positive_rate": 0.0,
+      "q025": -0.305,
+      "q975": -0.11
+    },
+    "MNAR_severe_missing_rate": {
+      "mean": 0.473971,
+      "positive_rate": 1.0,
+      "q025": 0.425,
+      "q975": 0.5225
+    },
+    "MNAR_severe_observed": {
+      "mean": 0.598132,
+      "positive_rate": 1.0,
+      "q025": 0.49633,
+      "q975": 0.689474
+    },
+    "MNAR_severe_tipping_missing_mean": {
+      "mean": -0.667326,
+      "positive_rate": 0.0,
+      "q025": -0.844444,
+      "q975": -0.507767
+    },
+    "MNAR_severe_truth": {
+      "mean": -0.159813,
+      "positive_rate": 0.0005,
+      "q025": -0.26,
+      "q975": -0.06
+    },
+    "MNAR_severe_upper": {
+      "mean": 0.74124,
+      "positive_rate": 1.0,
+      "q025": 0.685,
+      "q975": 0.79
+    }
+  },
+  "B_analytic": {
+    "MCAR": -0.16000000000000006,
+    "MNAR_moderate": 0.2036496350364963,
+    "MNAR_reverse": -0.5083916083916084,
+    "MNAR_severe": 0.5977186311787073
+  },
+  "B_bound_ambiguity": {
+    "MCAR": 1.0,
+    "MNAR_moderate": 1.0,
+    "MNAR_reverse": 0.016,
+    "MNAR_severe": 1.0
+  },
+  "B_bound_coverage": {
+    "MCAR": 1.0,
+    "MNAR_moderate": 1.0,
+    "MNAR_reverse": 1.0,
+    "MNAR_severe": 1.0
+  },
+  "B_wrong_positive_given_true_negative": {
+    "MCAR": 0.003501750875437719,
+    "MNAR_moderate": 1.0,
+    "MNAR_reverse": 0.0,
+    "MNAR_severe": 1.0
+  },
+  "cross_section_assets": 400,
+  "replications": 2000,
+  "seed": 20261228,
+  "unit": "percentage points per synthetic one-period equally-weighted cross-section; not annualized or market returns"
+}
