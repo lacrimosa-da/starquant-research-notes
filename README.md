@@ -42,3 +42,8 @@ The DOI identifies the archived version, not the moving main branch. Citation me
 Jin, L. (2026, December 29). *StarQuant Research Notes — Volume 2: Mechanical Overlap, Missingness, and Source Sensitivity* (v0.1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25726902
 
 [归档源码快照](https://github.com/lacrimosa-da/starquant-research-notes/tree/810980d88145897e70f6c415aad4aa977eca0c74/volume-2)。第一辑 DOI 与归档文件不变；第二辑另有独立 DOI。
+
+
+## 第三辑 / Volume 3
+
+[研究笔记第三辑（2026-12-31）](volume-3/): Stability, incremental information, window expiry and three research acceptance gates. 四篇方法笔记、可执行合成实验与结果；无真实证券、私有策略或账户。文字 CC BY 4.0，示例代码 MIT。
