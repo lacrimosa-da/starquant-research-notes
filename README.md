@@ -47,3 +47,9 @@ Jin, L. (2026, December 29). *StarQuant Research Notes — Volume 2: Mechanical 
 ## 第三辑 / Volume 3
 
 [研究笔记第三辑（2026-12-31）](volume-3/): Stability, incremental information, window expiry and three research acceptance gates. 四篇方法笔记、可执行合成实验与结果；无真实证券、私有策略或账户。文字 CC BY 4.0，示例代码 MIT。
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25835159.svg)](https://doi.org/10.5281/zenodo.25835159)
+
+Jin, L. (2026, December 31). *StarQuant Research Notes — Volume 3: Stability, Incremental Information, and Research Gates* (v0.1.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25835159
+
+[Immutable archived source](https://github.com/lacrimosa-da/starquant-research-notes/tree/1d190593935011e2d3f1d17303aaf205bedcfd72/volume-3). The DOI identifies the archived third volume; prior DOI records and frozen files are unchanged.
