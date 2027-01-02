@@ -1,0 +1,315 @@
+{
+  "IS_STRATEGY_PERFORMANCE_EVIDENCE": false,
+  "capital_and_costs": {
+    "assumptions": {
+      "cash_reference_return": "0.001",
+      "fee_rate": "0.0005",
+      "lot": 50,
+      "minimum_fee": "4",
+      "price": "19.73",
+      "reference_return": "0.0045",
+      "sell_levy_rate": "0.0004",
+      "slippage_per_side": "0.0006"
+    },
+    "cases": [
+      {
+        "account_end_value": "1195.06",
+        "available": "1200",
+        "buy_debit": "991.09",
+        "buy_fee": "4",
+        "buy_value": "987.09",
+        "capital": "1200",
+        "economic_excess": "-6.14",
+        "economic_excess_percent_of_account": "-0.511667",
+        "locked": "0",
+        "quantity": 50,
+        "residual_free_cash": "208.91",
+        "same_lock_cash_benchmark_end_value": "1201.20",
+        "same_quantity_reference_price_profit": "4.44",
+        "sell_fee": "4",
+        "sell_levy": "0.40",
+        "sell_value": "990.34",
+        "trading_profit_after_transaction_costs": "-5.15"
+      },
+      {
+        "account_end_value": "3000.59",
+        "available": "3000",
+        "buy_debit": "2965.28",
+        "buy_fee": "4",
+        "buy_value": "2961.28",
+        "capital": "3000",
+        "economic_excess": "-2.41",
+        "economic_excess_percent_of_account": "-0.080333",
+        "locked": "0",
+        "quantity": 150,
+        "residual_free_cash": "34.72",
+        "same_lock_cash_benchmark_end_value": "3003.00",
+        "same_quantity_reference_price_profit": "13.32",
+        "sell_fee": "4",
+        "sell_levy": "1.19",
+        "sell_value": "2971.03",
+        "trading_profit_after_transaction_costs": "0.56"
+      },
+      {
+        "account_end_value": "10018.80",
+        "available": "10000",
+        "buy_debit": "9875.86",
+        "buy_fee": "4.94",
+        "buy_value": "9870.92",
+        "capital": "10000",
+        "economic_excess": "8.80",
+        "economic_excess_percent_of_account": "0.088000",
+        "locked": "0",
+        "quantity": 500,
+        "residual_free_cash": "124.14",
+        "same_lock_cash_benchmark_end_value": "10010.00",
+        "same_quantity_reference_price_profit": "44.39",
+        "sell_fee": "4.95",
+        "sell_levy": "3.96",
+        "sell_value": "9903.45",
+        "trading_profit_after_transaction_costs": "18.68"
+      },
+      {
+        "account_end_value": "30056.40",
+        "available": "30000",
+        "buy_debit": "29627.57",
+        "buy_fee": "14.81",
+        "buy_value": "29612.76",
+        "capital": "30000",
+        "economic_excess": "26.40",
+        "economic_excess_percent_of_account": "0.088000",
+        "locked": "0",
+        "quantity": 1500,
+        "residual_free_cash": "372.43",
+        "same_lock_cash_benchmark_end_value": "30030.00",
+        "same_quantity_reference_price_profit": "133.18",
+        "sell_fee": "14.86",
+        "sell_levy": "11.88",
+        "sell_value": "29710.34",
+        "trading_profit_after_transaction_costs": "56.03"
+      },
+      {
+        "account_end_value": "3000.90",
+        "available": "900",
+        "buy_debit": "0",
+        "buy_fee": "0",
+        "buy_value": "0",
+        "capital": "3000",
+        "economic_excess": "0.00",
+        "economic_excess_percent_of_account": "0.000000",
+        "locked": "2100",
+        "quantity": 0,
+        "residual_free_cash": "900",
+        "same_lock_cash_benchmark_end_value": "3000.90",
+        "same_quantity_reference_price_profit": "0.00",
+        "sell_fee": "0",
+        "sell_levy": "0",
+        "sell_value": "0",
+        "trading_profit_after_transaction_costs": "0"
+      },
+      {
+        "account_end_value": "990.99",
+        "available": "990",
+        "buy_debit": "0",
+        "buy_fee": "0",
+        "buy_value": "0",
+        "capital": "990",
+        "economic_excess": "0.00",
+        "economic_excess_percent_of_account": "0.000000",
+        "locked": "0",
+        "quantity": 0,
+        "residual_free_cash": "990",
+        "same_lock_cash_benchmark_end_value": "990.99",
+        "same_quantity_reference_price_profit": "0.00",
+        "sell_fee": "0",
+        "sell_levy": "0",
+        "sell_value": "0",
+        "trading_profit_after_transaction_costs": "0"
+      }
+    ]
+  },
+  "corporate_actions": {
+    "dividend": {
+      "cash_per_new_unit": "1/5",
+      "ex_date_nav": "2000",
+      "ex_date_receivable": "40",
+      "ex_date_spendable_cash": "0",
+      "ex_price": "49/5",
+      "pay_date_nav": "2000",
+      "pay_date_receivable": "0",
+      "pay_date_spendable_cash": "40"
+    },
+    "initial_nav": "2000",
+    "reverse_split_cash_in_lieu": {
+      "after_nav": "300",
+      "before_nav": "300",
+      "cash_in_lieu_receivable": "3",
+      "integer_new_units": 33,
+      "post_price": "9",
+      "ratio_new_for_old": "1/3"
+    },
+    "split": {
+      "after_price": "10",
+      "after_units": "200",
+      "before_price": "20",
+      "before_units": 100,
+      "correct_marked_nav": "2000",
+      "ratio_new_for_old": "2",
+      "raw_price_change_percent": "-50",
+      "wrong_double_adjusted_nav": "4000",
+      "wrong_unchanged_quantity_marked_nav": "1000"
+    },
+    "subthreshold_split": {
+      "after_nav": "980",
+      "before_nav": "980",
+      "jump_screen_threshold_percent": 15,
+      "ratio_new_for_old": "8/7",
+      "raw_price_change_percent": "-25/2",
+      "screen_flags": false
+    }
+  },
+  "event_binding": {
+    "calendar_is_synthetic": true,
+    "case_count": 18,
+    "cases": [
+      {
+        "eligible_from": "2099-01-06T09:30:00",
+        "expected": "PASS",
+        "facts": [
+          {
+            "fact": "prior progress",
+            "plan": "SYN_PLAN_A"
+          },
+          {
+            "fact": "first execution",
+            "plan": "SYN_PLAN_B"
+          }
+        ],
+        "name": "date_only_valid",
+        "reason": "BOUND_SYNTHETIC_EVENT",
+        "verdict": "PASS"
+      },
+      {
+        "eligible_from": "2099-01-05T09:30:00",
+        "expected": "PASS",
+        "facts": [
+          {
+            "fact": "prior progress",
+            "plan": "SYN_PLAN_A"
+          },
+          {
+            "fact": "first execution",
+            "plan": "SYN_PLAN_B"
+          }
+        ],
+        "name": "exact_before_open_valid",
+        "reason": "BOUND_SYNTHETIC_EVENT",
+        "verdict": "PASS"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "wrong_security",
+        "reason": "FIELDS_NOT_BOUND_TO_EVIDENCE",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "wrong_plan",
+        "reason": "FIELDS_NOT_BOUND_TO_EVIDENCE",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "wrong_stage",
+        "reason": "FIELDS_NOT_BOUND_TO_EVIDENCE",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "backdated",
+        "reason": "FIELDS_NOT_BOUND_TO_EVIDENCE",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "invented_exact_time",
+        "reason": "FIELDS_NOT_BOUND_TO_EVIDENCE",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "UNKNOWN",
+        "name": "wrong_announcement",
+        "reason": "NO_TRUSTED_REFERENCE",
+        "verdict": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "name": "wrong_source",
+        "reason": "NO_TRUSTED_REFERENCE",
+        "verdict": "UNKNOWN"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "other_valid_document_bytes",
+        "reason": "REFERENCE_HASH_MISMATCH",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "self_consistent_forgery_with_new_hash",
+        "reason": "REFERENCE_HASH_MISMATCH",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "UNKNOWN",
+        "name": "missing_bytes",
+        "reason": "MISSING_EVIDENCE",
+        "verdict": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "name": "missing_hash",
+        "reason": "MISSING_EVIDENCE",
+        "verdict": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "name": "registered_unparseable_bytes",
+        "reason": "UNPARSEABLE_EVIDENCE",
+        "verdict": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "name": "no_next_calendar_day",
+        "reason": "CALENDAR_COVERAGE_INSUFFICIENT",
+        "verdict": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "name": "registered_contradictory_precision",
+        "reason": "CONTRADICTORY_PRECISION",
+        "verdict": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "name": "missing_trigger_plan_fact",
+        "reason": "NO_TRIGGER_PLAN_FACT",
+        "verdict": "UNKNOWN"
+      },
+      {
+        "expected": "UNKNOWN",
+        "name": "unknown_left_calendar_boundary",
+        "reason": "CALENDAR_COVERAGE_INSUFFICIENT",
+        "verdict": "UNKNOWN"
+      }
+    ],
+    "duplicate_admission": {
+      "facts_preserved_count": 2,
+      "repeated_inputs": 2,
+      "unique_trigger_count": 1
+    },
+    "expected_matches": 18
+  },
+  "evidence_class": "WHOLLY_SYNTHETIC_TEACHING_FIXTURES",
+  "schema_version": 1
+}
