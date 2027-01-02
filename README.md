@@ -58,3 +58,8 @@ Jin, L. (2026, December 31). *StarQuant Research Notes — Volume 3: Stability, 
 ## 第四辑 / Volume 4
 
 [研究笔记第四辑（2027-01-02）](volume-4/): Executability and Event-Evidence Integrity / 真实可成交性与公告证据。三篇方法笔记与全合成的公司行为、离散资金成本、公告绑定反例，可离线复现；不构成实际收益证据。文字 CC BY 4.0，示例代码 MIT。第四辑暂未获得独立归档 DOI；此前各辑 DOI 及归档不变。
+
+
+## 第五辑 / Volume 5
+
+[研究笔记第五辑（2027-01-02）](volume-5/): Falsifying Market Anomalies and Executable Excess Returns / 市场异象的证伪与真实可成交性。三篇脱敏方法笔记、研究结果的证据等级说明与三种可复现的合成反例；不公开原始行情、私人策略或账户，非全量独立历史复现。文字 CC BY 4.0，示例代码 MIT。第五辑尚无独立 DOI；此前各辑与归档不变。

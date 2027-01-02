@@ -1,0 +1,30 @@
+{
+  "evidence": "SYNTHETIC_ONLY",
+  "relative_vs_absolute": {
+    "a_return": "-0.4",
+    "b_return": "-0.2",
+    "b_minus_a_return": "0.2"
+  },
+  "full_exposure": [
+    "100",
+    "80.0",
+    "64.00"
+  ],
+  "reduced_exposure": [
+    "100",
+    "80.0",
+    "78.400"
+  ],
+  "lot_rejection": {
+    "status": "REJECTED",
+    "shares": 0,
+    "net_pnl": "0",
+    "occupied_cash": "0"
+  },
+  "lot_executable": {
+    "status": "SIMULATED",
+    "shares": 100,
+    "net_pnl": "52.00",
+    "occupied_cash": "3105"
+  }
+}
